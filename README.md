@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة gotenberg_client للغة APL
 
 مكتبة gotenberg_client للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `gotenberg_client`.
